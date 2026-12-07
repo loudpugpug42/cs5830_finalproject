@@ -1,0 +1,10 @@
+# Shared by every analysis in this repository
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Raw Scryfall bulk files (large; download them, see README.md)
+/data/

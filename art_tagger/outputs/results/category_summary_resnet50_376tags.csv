@@ -1,0 +1,7 @@
+category,n_tags,mean_train_count,test_mAP,artist_test_mAP
+creature & figure,71,1420.761,0.401,0.324
+media & style,17,1870.059,0.329,0.269
+setting,60,885.7,0.293,0.269
+object & detail,187,966.112,0.262,0.232
+count,9,1654.0,0.217,0.225
+composition,32,654.219,0.194,0.158

@@ -1,0 +1,7 @@
+# Downloaded card art: copyrighted, do not commit (see README.md)
+images/
+# Model weights and training logs
+outputs/checkpoints/
+outputs/runs/
+outputs/features/
+outputs/*.log
