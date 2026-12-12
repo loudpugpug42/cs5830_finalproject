@@ -1,0 +1,19 @@
+# Install PyTorch first (CUDA 12.8 build):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+numpy
+pandas
+pyarrow
+scikit-learn
+pillow
+requests
+tqdm
+matplotlib
+seaborn
+timm
+imagehash
+iterative-stratification
+tensorboard
+grad-cam
+ipykernel
+nbformat
+nbclient

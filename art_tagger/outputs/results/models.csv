@@ -1,0 +1,7 @@
+run,method,n_tags,split,mAP,macro_f1,micro_f1,micro_precision,micro_recall,P@5,R@5,epochs
+resnet50_376tags,resnet50,376,val,0.2843,0.3482,0.4467,0.3999,0.5059,0.5595,0.3224,5
+resnet50_376tags,resnet50,376,test,0.2891,0.3159,0.4339,0.3908,0.4877,0.5645,0.3251,5
+resnet50_376tags,resnet50,376,artist_test,0.2503,0.2720,0.4077,0.3646,0.4624,0.5137,0.3148,5
+small_cnn_376tags,small_cnn,376,val,0.1674,0.2396,0.3403,0.2732,0.4511,0.4696,0.2621,38
+small_cnn_376tags,small_cnn,376,test,0.1685,0.2061,0.3264,0.2628,0.4306,0.4712,0.2620,38
+small_cnn_376tags,small_cnn,376,artist_test,0.1504,0.1780,0.3087,0.2468,0.4120,0.4380,0.2633,38

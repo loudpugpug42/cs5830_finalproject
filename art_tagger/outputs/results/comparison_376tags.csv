@@ -1,0 +1,6 @@
+model,test_mAP,test_macro_f1,test_micro_f1,test_P@5,artist_test_mAP,artist_test_macro_f1,artist_test_micro_f1,artist_test_P@5
+prior,0.0264,0.0485,0.0515,0.2883,0.0245,0.0451,0.0479,0.2762
+small_cnn_376tags,0.1685,0.2061,0.3264,0.4712,0.1504,0.178,0.3087,0.438
+resnet50 features + linear,0.1758,0.2177,0.3341,0.4566,0.1544,0.1872,0.3152,0.4241
+resnet50 features + mlp,0.1979,0.2319,0.3496,0.4832,0.1732,0.2036,0.3339,0.4483
+resnet50_376tags,0.2891,0.3159,0.4339,0.5645,0.2503,0.272,0.4077,0.5137
